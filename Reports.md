@@ -36,9 +36,10 @@ Proposal
 * Visit Baoshang, take the pictures of excavator
 
 ### Wen
-* Try to figure out the reason why it the issue occour
+* Try to figure out the reason why it the issue occour see [Issues](https://github.com/audioguys/Computer-Vision-based-Excavator-Bucket-Filling-Estimation/issues/2).
 
 ### Thu
+* Excavator dataset annotation
 
 ### Fri
 
